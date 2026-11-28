@@ -34,8 +34,9 @@ const getSortedByAmtAvailable = (assets: Asset[], year: number): Asset[] => {
  *
  * This function does the drawdowns, and returns the details
  *
- * Groups them by assets to draw down on first.  eg uk bank may be 1 group on its own
- * au super might be another group
+
+ * 
+ * groupedAssets is a list of lists of assets, grouped by drawdown preference.  The first list of assests is the first to drawdown.
  *
  * Within that group, just go through them 1 at a time taking off what is required.
  * This does mean that we will use all of one asset before moving onto another.
@@ -55,6 +56,9 @@ export const createAutoDrawdowns = (
     // preference of drawdown
     groupedAssets.forEach((assets: Asset[]) => {
       if (stillToDrawdownAmt > 0) {
+        // TODO: preferredminAmt is also used in this function.
+        // TODO: perhaps we run this code with flag indicating preferredMinAmt should be respected, and then again where it shouldn't if
+        // there is still a shortfall.
         const sortedByAmtAvailable = getSortedByAmtAvailable(assets, year)
 
         // divide the amount still to drawdown by the number of assets still to process
@@ -68,6 +72,7 @@ export const createAutoDrawdowns = (
           const nextHistory = asset.history.find((it) => it.year === year + 1) // next history - for manipulating it
           if (!nextHistory) throw new Error(`history cannot be found ${asset.name}, ${year}`)
 
+          // If the next years calculated value is > preferredMinAmt, then we can drawdown that extra amount.
           const amtCanRemove = nextHistory.value > asset.preferredMinAmt ? nextHistory.value - asset.preferredMinAmt : 0
 
           const amountToRemove =
