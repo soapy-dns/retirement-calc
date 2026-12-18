@@ -9,10 +9,15 @@ const withMDX = createMDX({
   }
 })
 
+const isProd = process.env.NODE_ENV === "production"
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"]
+  pageExtensions: ["js", "jsx", "ts", "tsx", "md", "mdx"],
+  typescript: {
+    tsconfigPath: isProd ? "tsconfig.build.json" : "tsconfig.json"
+  }
 }
 
 export default withMDX(nextConfig)
