@@ -28,12 +28,12 @@ export const ConfigNavBar = () => {
   }
 
   const tabHover = "hover:bg-secondary transition-colors duration-200 delay-200"
-  const selectedTabClassNames = "border-b-4  bg-secondary border-b-primary-foreground "
+  const selectedTabClassNames = "border-b-4  bg-secondary border-b-primary "
 
   return (
     <nav
       id={configNavBarId}
-      className=" mb-4 grid grid-cols-3 bg-muted  divide-x-2 border-b-2 border-b-primary-foreground"
+      className=" mb-4 grid grid-cols-3 bg-muted  divide-x-2 border-b-2 border-b-primary"
       aria-label="sub menu"
     >
       <button

@@ -48,7 +48,6 @@ export const FileImportModal: React.FC<Props> = ({ showModal, handleCancel }) =>
 
         setButtonStatus(ButtonStatus.disabled)
         window.scrollTo(0, 0) // scroll to top of page on successful import
-
       } catch (e) {
         setButtonStatus(ButtonStatus.disabled)
 
@@ -70,8 +69,7 @@ export const FileImportModal: React.FC<Props> = ({ showModal, handleCancel }) =>
             <input
               id="file"
               accept="application/json"
-              // className="border-2 file:bg-primary file:border-0 file:text-white ml-4"
-              className={`ml-4 border-2 focus:outline focus:outline-primary-foreground file:bg-primary  file:py-2 file:px-4 file:text-white `}
+              className={`ml-4 border-2 focus:outline focus:outline-primary file:bg-primary  file:py-2 file:px-4 file:text-primary-foreground file:border-0 file:rounded-full file:cursor-pointer hover:file:bg-primary-darker`}
               name="scenarioFile"
               type="file"
               onChange={changeHandler}

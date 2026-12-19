@@ -64,7 +64,7 @@ const ChartPage = () => {
   return (
     <main className="my-24">
       <div className="mx-auto h-1/2 w-3/4">
-        <div className="flex justify-center items-center text-primary-foreground ">
+        <div className="flex justify-center items-center text-primary ">
           <div>
             <Label className="mr-4" htmlFor="selectChart">
               Select a chart

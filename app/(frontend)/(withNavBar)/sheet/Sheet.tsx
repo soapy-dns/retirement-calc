@@ -90,10 +90,7 @@ const Sheet: React.FC<Props> = ({ calculationResultsSuccess }: Props) => {
         <table className="relative min-w-full table-fixed divide-y divide-gray-200 py-4">
           <thead className="sticky top-0 z-30 bg-muted ">
             <tr>
-              <th
-                scope="col"
-                className="z-30 bg-muted italic text-primary-foreground md:first:sticky md:first:left-0 max-w-48 "
-              >
+              <th scope="col" className="z-30 bg-muted italic text-primary md:first:sticky md:first:left-0 max-w-48 ">
                 <DisplayOptionsMenu />
               </th>
               <HeadingRow />
