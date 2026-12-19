@@ -69,7 +69,7 @@ export const FileImportModal: React.FC<Props> = ({ showModal, handleCancel }) =>
             <input
               id="file"
               accept="application/json"
-              className={`ml-4 border-2 focus:outline focus:outline-primary file:bg-primary  file:py-2 file:px-4 file:text-primary-foreground file:border-0 file:rounded-full file:cursor-pointer hover:file:bg-primary-darker`}
+              className={`ml-4 border-2 focus:outline focus:outline-primary file:bg-primary  file:py-2 file:px-4 file:text-primary-foreground  file:cursor-pointer hover:file:bg-primary-darker`}
               name="scenarioFile"
               type="file"
               onChange={changeHandler}

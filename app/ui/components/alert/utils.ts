@@ -31,7 +31,7 @@ export const getTextForegroundColor = (alertType?: AlertType) => {
       return "text-warning-foreground"
 
     case AlertType.INFO:
-      return "text-info-foreground"
+      return "text-primary "
 
     default:
       return "text-monochrome"

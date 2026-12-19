@@ -22,7 +22,7 @@ describe("AlertIcon", () => {
 
   it("renders the correct icon for INFO type", () => {
     const { container } = render(<AlertIcon alertType={AlertType.INFO} />)
-    expect(container.querySelector(".text-info-foreground")).toBeInTheDocument()
+    expect(container.querySelector(".text-primary")).toBeInTheDocument()
   })
 
   it("renders nothing for undefined type", () => {

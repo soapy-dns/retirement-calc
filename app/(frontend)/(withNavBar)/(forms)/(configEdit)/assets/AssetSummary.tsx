@@ -57,13 +57,13 @@ export const AssetSummary = ({ asset, removeAllowed }: IAssetItemDisplay) => {
       <Card>
         <div className="grid grid-cols-3 justify-items-auto ">
           <div className="sm:flex-col  border-r border-primary text-primary justify-center items-center text-center hidden sm:flex">
-            <AssetClassIcon className="h-12 w-12" />
+            <AssetClassIcon className="h-12 w-12 " />
             <div className="font-semibold px-2">{type}</div>
           </div>
 
           <div className="col-span-3 sm:col-span-2 px-4">
             <div className="mb-4">
-              <h2 className="my-auto text-primary">{name}</h2>
+              <h2 className="my-auto ">{name}</h2>
             </div>
             {isCashAsset(className) && (asset as CashAsset).incomeBucket && (
               <>
