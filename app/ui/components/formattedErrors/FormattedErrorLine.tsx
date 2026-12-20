@@ -38,25 +38,31 @@ export const FormattedErrorLine: React.FC<ComponentProps> = ({ error, assets, tr
     }
   } else if (error.path[0] === "assets" && typeof error.path[1] === "number") {
     const asset = assets[error.path[1]]
-    path = `/assets/${asset.id}`
+    path = `/assets/${encodeURIComponent(String(asset.id))}`
     linkText = asset.name
   } else if (error.path[0] === "transfers" && typeof error.path[1] === "number") {
     if (!transfers) {
       return " Error with transfers"
     }
     const transfer = transfers[error.path[1]]
-    path = `/transfers/${transfer.id}`
+    path = `/transfers/${encodeURIComponent(String(transfer.id))}`
     linkText = "transfer"
   } else {
     linkText = `${error.path[0]} ${error.path[1]}`
   }
+
+  // makes sure that the path is a valid relative path and not an absolute URL or a path with backslashes (athough /asset and /transfer should be safe anyway)
+  const safePath =
+    typeof path === "string" && path.startsWith("/") && !path.startsWith("//") && !path.includes("\\")
+      ? path
+      : undefined
 
   return (
     <li className="flex items-center justify-center">
       {path && linkText && (
         <>
           <span>Error in&nbsp;</span>
-          <Link className="text-primary underline" href={path}>
+          <Link className="text-primary underline" href={safePath || "#"}>
             {linkText}
           </Link>
           {/* {" - "}
