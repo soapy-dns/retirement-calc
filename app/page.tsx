@@ -62,7 +62,7 @@ export default function SplashPage() {
         <AppBanner />
       </div>
 
-      <div className="bg-primary text-white -skew-y-4 relative -top-36 -mb-8">
+      <div className="bg-primary text-primary-foreground -skew-y-4 relative -top-36 -mb-8">
         <div className="px-12 pt-44 pb-12 text-center skew-y-4">
           <h1 className="font-semibold text-4xl">{mainText}</h1>
           <p className="text-lg">{subText}</p>

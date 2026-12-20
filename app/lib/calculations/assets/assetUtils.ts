@@ -51,7 +51,8 @@ export const getAssetWithMatchingName = (scenario: IScenario, assetName: string)
   return getAssetData(scenario, assetName)
 }
 
-export const getGroupedDrawdownableAssets = (year: number, assets: Asset[]) => {
+// returns a list of a list of assets, grouped by drawdown preference.
+export const getGroupedDrawdownableAssets = (year: number, assets: Asset[]): Asset[][] => {
   const drawdownableAssets = getDrawdownableAssets(assets, year)
 
   drawdownableAssets.forEach((it) => it.name)

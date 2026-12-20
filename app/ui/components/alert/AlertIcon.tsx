@@ -22,7 +22,7 @@ export const AlertIcon: React.FC<AlertIconProps> = ({ alertType }) => {
       return <CheckCircleIcon className="h-6 w-6 text-success-foreground stroke-2" />
 
     case AlertType.INFO:
-      return <InformationCircleIcon className="h-6 w-6 text-info-foreground stroke-2" />
+      return <InformationCircleIcon className="h-6 w-6 text-primary  stroke-2" />
 
     default:
       return null

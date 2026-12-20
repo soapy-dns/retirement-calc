@@ -19,7 +19,7 @@ export const Row = ({ rowIdentifier, cells, bold = false }: IRow) => {
     <tr className="hover:bg-muted bg-white group">
       <th
         scope="row"
-        className={`text-left py-2 px-4 group-hover:bg-muted md:sticky left-0 bg-white text-primary-foreground max-w-48`}
+        className={`text-left py-2 px-4 group-hover:bg-muted md:sticky left-0 bg-white text-primary max-w-48`}
       >
         <p className="font-semibold">{rowIdentifier}</p>
       </th>

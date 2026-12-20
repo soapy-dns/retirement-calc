@@ -1,6 +1,6 @@
 import { isCapitalAsset } from "@/app/ui/utils"
 import { Asset } from "./Asset"
-import { AssetGroup, CapitalAssetGroup } from "@/app/lib/calculations/types"
+import { CapitalAssetGroup } from "@/app/lib/calculations/types"
 
 export interface AssetSplitItem {
   assetClass: string

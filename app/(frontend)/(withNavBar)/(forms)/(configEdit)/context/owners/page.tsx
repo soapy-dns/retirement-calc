@@ -160,12 +160,11 @@ const OwnersPage: React.FC = () => {
             return (
               <Card key={it.id}>
                 <div className="flex justify-between items-start">
-                  <h2 className="text-primary-foreground ">Person {index + 1}</h2>
-
+                  <h2 className="text-primary ">Person {index + 1}</h2>
                   {fields.length === 2 && (
                     <Button onClick={() => handleDelete(it.identifier)} buttonType={ButtonType.tertiary}>
                       <div className="flex items-center gap-2">
-                        <Trash2Icon className="h-5 w-5" />
+                        <Trash2Icon className="h-5 w-5 text-tertiary" />
                       </div>
                     </Button>
                   )}
@@ -173,7 +172,7 @@ const OwnersPage: React.FC = () => {
 
                 <input
                   type="hidden"
-                  className="w-full text-secondary-foreground border-2 border-blue-300"
+                  className=""
                   id={`items.${index}.identifier`}
                   {...register(`items.${index}.identifier`)}
                 />
@@ -210,7 +209,7 @@ const OwnersPage: React.FC = () => {
           <div className="mx-auto sm:w-3/4 flex justify-center mb-4">
             <Button buttonType={ButtonType.tertiary} onClick={handleAdd}>
               <div className="flex gap-2 items-center justify-center">
-                <PlusCircleIcon className="h-6 w-6" />
+                <PlusCircleIcon className="h-6 w-6 text-red-500" />
                 <div>Add another person</div>
               </div>
             </Button>

@@ -39,7 +39,7 @@ export const MoreMenu = () => {
         leaveFrom="transform opacity-100 scale-100"
         leaveTo="transform opacity-0 scale-95"
       >
-        <MenuItems className="absolute right-0 z-10 mt-2 w-56 origin-top-right rounded-md bg-white shadow-lg  focus:outline  focus:outline-white border-2 border-primary-foreground">
+        <MenuItems className="absolute right-0 z-10 mt-2 w-56 origin-top-right rounded-md bg-white shadow-lg  focus:outline  focus:outline-white border-2 border-primary">
           <div className="py-1">
             <MenuItem>
               {({ focus }) => (

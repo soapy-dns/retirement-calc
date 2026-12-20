@@ -26,7 +26,10 @@ export const AppNavBarMobile = () => {
   // const selectedTabClassNames = "border-b-4"
 
   return (
-    <nav className=" flex h-10 flex-row justify-center border-0 bg-primary py-1 pl-3 text-white" aria-label="menu">
+    <nav
+      className=" flex h-10 flex-row justify-center border-0 bg-primary py-1 pl-3 text-primary-foreground"
+      aria-label="menu"
+    >
       <ScenarioMenu />
       <Menu as="div" className="relative flex justify-center">
         <MenuButton className=" border-x hover:bg-primary-darker" aria-label="More options">

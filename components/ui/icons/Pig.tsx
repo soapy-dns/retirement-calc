@@ -6,7 +6,7 @@ interface Props {
 export function Pig({ size, foregroundColor, stroke }: Props) {
   const width = size ? `w-${size}` : "w-8"
   const height = size ? `h-${size}` : "h-8"
-  const foreground = foregroundColor || "text-primary-foreground"
+  const foreground = foregroundColor || "text-primary"
   const strokeSize = `stroke-${stroke}` || "stroke-2"
 
   return (

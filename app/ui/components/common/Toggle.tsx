@@ -26,8 +26,8 @@ export const Toggle: React.FC<Props> = ({
   const cols = 2 // TODO: depends on num of options
 
   // hover: bg - primary - darker
-  const selectedClasses = "  bg-primary  text-white "
-  const unselectedClasses = " text-primary-foreground  "
+  const selectedClasses = "  bg-primary  text-primary-foreground  "
+  const unselectedClasses = " text-primary  "
 
   return (
     <div className="grid md:w-1/3 grid-cols-2">

@@ -31,13 +31,13 @@ export const FormGroup: React.FC<IFormGroup> = ({ id, label, helpText, helpAriaL
             className="focus:outline focus:outline-2 focus:outline-primary cursor-pointer"
             aria-label={helpAriaLabel || "Help"}
           >
-            <QuestionMarkCircleIcon className="h-5 w-5 text-primary-foreground" />
+            <QuestionMarkCircleIcon className="h-5 w-5 text-primary " />
           </button>
         )}
       </div>
       <div className="ml-8">{children}</div>
 
-      {showHelpText && <div className="ml-4 italic text-primary-foreground">{helpText}</div>}
+      {showHelpText && <div className="ml-4 italic text-primary">{helpText}</div>}
 
       {errorMsg && <ValidationError id={getErrorMsgId(id)} errorMsg={errorMsg} />}
     </div>

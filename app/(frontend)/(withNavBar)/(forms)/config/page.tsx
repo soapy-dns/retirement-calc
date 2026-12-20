@@ -26,7 +26,7 @@ const ConfigPage: React.FC = () => {
 
   return (
     <main>
-      <div className="flex content-center text-primary-foreground justify-center">
+      <div className="flex content-center text-primary justify-center">
         <h1 className="flex items-center gap-2">
           {headingText}
           <InfoButton showInfo={toggleHelpText} />
