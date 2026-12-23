@@ -42,12 +42,12 @@ export const OwnersDisplay: React.FC = () => {
           {fullOwnerDetails &&
             fullOwnerDetails?.map((it) => (
               <li key={it.identifier} className="my-4">
-                <p className="font-semibold"> {it.ownerName}</p>
+                <p className="font-semibold text-primary"> {it.ownerName}</p>
                 {it.yearsLeft && (
                   <>
                     <p>
                       Based on your age, you may be expected to live, on average, to around{" "}
-                      <span className="font-semibold">{it.deathAge}</span>.
+                      <span className="font-semibold text-primary">{it.deathAge}</span>.
                     </p>
                     <p>
                       This means you need to plan for at least the next{" "}
