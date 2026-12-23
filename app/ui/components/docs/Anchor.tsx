@@ -15,7 +15,7 @@ export default function Anchor({
       <Link
         href={href}
         scroll={true}
-        className={` text-primary text-base focus:outline focus:outline-2 focus:outline-primary ${className}`}
+        className={` text-primary focus:outline focus:outline-2 focus:outline-primary ${className}`}
       >
         {children}
       </Link>

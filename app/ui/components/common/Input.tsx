@@ -34,7 +34,7 @@ export const Input: React.FC<IInput> = ({
 }) => {
   const colorClasses = isError
     ? "border-destructive-foreground text-destructive-foreground border-2 bg-destructive"
-    : "border border-muted0"
+    : "border border-primary "
 
   let roundedClasses
   if (!prefix && !suffix) {

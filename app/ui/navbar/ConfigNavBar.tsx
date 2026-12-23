@@ -27,13 +27,13 @@ export const ConfigNavBar = () => {
     updateActiveTab(ConfigTab.transfers)
   }
 
-  const tabHover = "hover:bg-secondary transition-colors duration-200 delay-200"
-  const selectedTabClassNames = "border-b-4  bg-secondary border-b-primary "
+  const tabHover = "hover:bg-accent transition-colors duration-200 delay-200"
+  const selectedTabClassNames = "border-b-4  bg-accent border-b-primary "
 
   return (
     <nav
       id={configNavBarId}
-      className=" mb-4 grid grid-cols-3 bg-muted  divide-x-2 border-b-2 border-b-primary"
+      className=" mb-4 grid grid-cols-3  divide-x-2 border-b-2 border-b-primary  bg-secondary text-white    "
       aria-label="sub menu"
     >
       <button

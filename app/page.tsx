@@ -77,11 +77,11 @@ export default function SplashPage() {
         <p>The results can be viewed as charts or as a spreadsheet.</p>
 
         <div className="mx-4">
-          <div className="relative z-1 text-gray-700 ">
+          <div className="relative z-1">
             <div className="flex justify-center my-8 z-10">
               <div className="w-1/2 md:w-1/4">
                 <LinkButton ref={startNowRef} href={AppPath.config} linkType={LinkType.primary}>
-                  <div className="text-xl text-center">Start now!</div>
+                  <div className="text-xl text-center text-primary-foreground">Start now!</div>
                 </LinkButton>
               </div>
             </div>
@@ -89,7 +89,7 @@ export default function SplashPage() {
             <div className={`fixed bottom-4  flex z-10 ${displayClass}`}>
               <div className="w-48">
                 <LinkButton href={AppPath.config} linkType={LinkType.primary}>
-                  <div className="text-xl text-center">Start now!</div>
+                  <div className="text-xl text-center text-primary-foreground">Start now!</div>
                 </LinkButton>
               </div>
             </div>
