@@ -33,8 +33,8 @@ export const Input: React.FC<IInput> = ({
   ...rest
 }) => {
   const colorClasses = isError
-    ? "border-destructive-foreground text-destructive-foreground border-2 bg-destructive"
-    : "border border-muted0"
+    ? "border-destructive-foreground text-destructive-foreground border-2 bg-destructive focus:outline-destructive"
+    : "border border-primary focus:outline-primary"
 
   let roundedClasses
   if (!prefix && !suffix) {
@@ -51,7 +51,7 @@ export const Input: React.FC<IInput> = ({
       <input
         {...rest}
         id={id}
-        className={`my-2 h-8 w-3/4 p-4 ${roundedClasses} ${colorClasses} ${className} focus:outline-2 focus:outline-primary caret-primary`}
+        className={`my-2 h-8 w-3/4 p-4 ${roundedClasses} ${colorClasses} ${className} focus:outline-2  caret-primary`}
         value={value}
         placeholder={placeholder}
         disabled={disabled}

@@ -48,6 +48,7 @@ export const CheckboxQuestion = React.forwardRef<HTMLInputElement, CheckboxProps
         const { label, value: checkboxValue } = option
         return (
           <div className="flex gap-2" key={ind_id}>
+            {/* // TODO: it is the className that is causing weird stuff to happen!!! peer, relative or appearance-none */}
             <input
               type="checkbox"
               name={name}
@@ -55,8 +56,7 @@ export const CheckboxQuestion = React.forwardRef<HTMLInputElement, CheckboxProps
               value={checkboxValue}
               ref={forwardedRef}
               onChange={handleOnChange}
-              className="mt-1 h-6 w-6 shrink-0  rounded-sm border-2  bg-muted text-primary-foreground  cursor-pointer"
-              // TODO: it is the className that is causing weird stuff to happen!!!  peer, relative or appearance-none
+              className="mt-1 h-6 w-6 shrink-0  rounded-sm border-2  accent-primary text-primary-foreground  cursor-pointer"
             />
             <label htmlFor={name} className="my-auto  cursor-pointer">
               {label}

@@ -22,7 +22,7 @@ export const Cell = ({ cellData, bold = false }: ICell) => {
 
   return (
     <td
-      className={`px-4 text-sm font-medium ${textColor} ${fontWeight} group-hover:bg-muted  whitespace-nowrap first:sticky first:left-0`}
+      className={`px-4 text-sm font-medium ${textColor} ${fontWeight} group-hover:bg-muted group-hover:text-accent  whitespace-nowrap first:sticky first:left-0`}
     >
       {displayValue}
     </td>

@@ -5,7 +5,7 @@ interface ILabel {
 }
 export const Label: React.FC<ILabel> = ({ htmlFor, children, className }) => {
   return (
-    <label className={`font-bold ${className}`} htmlFor={htmlFor}>
+    <label className={`font-bold  text-primary ${className}`} htmlFor={htmlFor}>
       {children}
     </label>
   )

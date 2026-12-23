@@ -17,48 +17,48 @@ export const Features: React.FC = () => {
       <h2 className="text-center text-3xl font-semibold mb-8">Features</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
         <SplashFeature.Root>
-          <CircleDollarSign className="text-primary w-6 h-6 mb-4" aria-hidden />
+          <CircleDollarSign className="text-primary w-8 h-8 mb-4" aria-hidden />
           <SplashFeature.Text>Free forever.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <Footprints className="text-primary w-6 h-6 mb-4" aria-hidden />
+          <Footprints className="text-primary w-8 h-8 mb-4" aria-hidden />
           <SplashFeature.Text>No tracking or ads.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <CloudOff className="text-primary w-6 h-6 mb-4" aria-hidden />
+          <CloudOff className="text-primary w-8 h-8 mb-4" aria-hidden />
           <SplashFeature.Text>We don&apos;t store any of your data.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <ScrollText className="text-primary w-6 h-6 mb-4" aria-hidden />
-          <SplashFeature.Text>You can compare scenarios.</SplashFeature.Text>
+          <ScrollText className="text-primary w-8 h-8 mb-4" aria-hidden />
+          <SplashFeature.Text>Can compare scenarios.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <Flag className="text-primary w-6 h-6 mb-4 " aria-hidden />
+          <Flag className="text-primary w-8 h-8 mb-4 " aria-hidden />
           <SplashFeature.Text>Works for Australia & UK.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <ChartLine className="text-primary w-6 h-6 mb-4 " aria-hidden />
-          <SplashFeature.Text>Has charts for easier visualisation.</SplashFeature.Text>
+          <ChartLine className="text-primary w-8 h-8 mb-4 " aria-hidden />
+          <SplashFeature.Text>Charts for easier visualisation.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <Sheet className="text-primary w-6 h-6 mb-4  " aria-hidden />
-          <SplashFeature.Text>Has spreadsheet for in-depth analysis.</SplashFeature.Text>
+          <Sheet className="text-primary w-8 h-8 mb-4  " aria-hidden />
+          <SplashFeature.Text>Spreadsheet for in-depth analysis.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <Calculator className="text-primary w-6 h-6 mb-4  " aria-hidden />
+          <Calculator className="text-primary w-8 h-8 mb-4  " aria-hidden />
           <SplashFeature.Text>Calculates taxes and asset drawdowns.</SplashFeature.Text>
         </SplashFeature.Root>
 
         <SplashFeature.Root>
-          <Save className="text-primary w-6 h-6 mb-4  " aria-hidden />
-          <SplashFeature.Text>Can export / re-import scenarios locally.</SplashFeature.Text>
+          <Save className="text-primary w-8 h-8 mb-4  " aria-hidden />
+          <SplashFeature.Text>Can save scenarios locally.</SplashFeature.Text>
         </SplashFeature.Root>
       </div>
     </div>
