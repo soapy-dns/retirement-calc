@@ -42,8 +42,6 @@ const ChartDisplay: React.FC<ChartDisplayProps> = ({ chartType }) => {
     accumulatedNpvTaxData
   } = calculationResults
 
-  console.log("chartType", chartType)
-
   switch (chartType) {
     case ChartType.capitalAssets:
       return <CalculatedAssetLineChart yearRange={yearRange} graphData={calculatedAssetData} />
@@ -62,7 +60,6 @@ const ChartDisplay: React.FC<ChartDisplayProps> = ({ chartType }) => {
       const accumulatedNpvTaxDataAndLabel = { "Accumulated Tax (Today's money)": accumulatedNpvTaxData }
       return <CalculatedAssetLineChart yearRange={yearRange} graphData={accumulatedNpvTaxDataAndLabel} />
     case ChartType.capitalAssetByAssetClass:
-      console.log("graphCapitalAssetByAssetClassData", graphCapitalAssetByAssetClassData)
       return <CalculatedAssetLineChart yearRange={yearRange} graphData={graphCapitalAssetByAssetClassData} />
 
     default:

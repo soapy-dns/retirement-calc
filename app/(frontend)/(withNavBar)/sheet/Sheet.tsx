@@ -22,7 +22,7 @@ import { CalculationResultsSuccess } from "@/app/lib/calculations/types"
 
 const EmptyLine = () => {
   return (
-    <tr>
+    <tr className="bg-white border-b-0 border-t-1 border-secondary">
       <td>&nbsp;</td>
     </tr>
   )

@@ -163,7 +163,7 @@
     @apply 
   } */
   body {
-    @apply bg-background text-foreground;
+    @apply bg-white text-foreground;
 
     /* @apply text-gray-800 bg-white bg-background text-foreground;; */
   }
