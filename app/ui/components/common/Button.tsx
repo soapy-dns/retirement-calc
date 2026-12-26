@@ -42,7 +42,7 @@ export const Button: React.FC<IButton> = ({ buttonType, disabled = false, size, 
   const getButtonClassName = () => {
     switch (buttonType) {
       case ButtonType.primary:
-        return `my-4 rounded-full ${cursorType} focus:outline-hidden focus:ring-1 focus:ring-offset-2  border-2 border-white focus:ring-primary/75 bg-primary py-2 px-4 shadow-md shadow-primary-darker/50 hover:shadow-primary-darker/25 text-primary-foreground hover:bg-primary-darker disabled:opacity-40 display-block ${sizeClass} flex justify-center items-center`
+        return `my-4 rounded-full ${cursorType} focus:outline-hidden focus:ring-1 focus:ring-offset-2  border-2 border-white focus:ring-primary/75 bg-gradient-to-r from-primary to-secondary  py-2 px-4 shadow-md shadow-primary-darker/50 hover:shadow-primary-darker/25 text-primary-foreground hover:bg-primary-darker disabled:opacity-40 display-block ${sizeClass} flex justify-center items-center`
 
       case ButtonType.secondary:
         return `display-block w-full my-4 rounded-full ${cursorType} border-2  border-primary  py-2 px-4 text-primary  disabled:opacity-40 focus:outline-hidden focus:ring-1 focus:ring-offset-2  focus:ring-primary/75 flex flex-row justify-center items-center ${sizeClass}`
